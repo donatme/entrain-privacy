@@ -19,7 +19,7 @@
 <body>
 <main>
   <h1>Entrain</h1>
-  <p>Дата / Date: 23.12.2026</p>
+  <p>Дата / Date: 24.12.2026</p>
   <nav><a href="#ru">Русский</a><a href="#en">English</a></nav>
 
   <section id="ru">
@@ -32,18 +32,28 @@
       <li>тренировки: упражнения, вес, повторы, время и даты;</li>
       <li>вес тела, если вы решили его записывать;</li>
       <li>ответы на вопросы для плана: возраст, цель, дни, оборудование, опыт и ограничения по здоровью;</li>
-      <li>настройки приложения.</li>
+      <li>настройки приложения;</li>
+      <li>адрес почты и номер аккаунта Google, с которым вы вошли.</li>
     </ul>
 
     <h3>Где хранятся данные</h3>
-    <p>Данные хранятся только на вашем телефоне. Приложение не имеет доступа к интернету и не отправляет их разработчику или кому-либо ещё. Резервное копирование данных приложения в аккаунт Google отключено.</p>
-    <p>В приложении нет регистрации, рекламы и сбора статистики.</p>
+    <p>Данные хранятся на вашем телефоне. Копия хранится в скрытой папке приложения на вашем Google Диске, чтобы записи вернулись после смены телефона или удаления приложения. Копию создаёт и обновляет само приложение, она передаётся в Google по защищённому соединению. У разработчика нет доступа ни к записям на телефоне, ни к копии, своего сервера у приложения нет.</p>
+    <p>В приложении нет рекламы и сбора статистики.</p>
+    <p>Вы можете сами сохранить записи в файл. В нём есть вес тела и ответы о здоровье, и его прочитает любой, кому вы его передадите.</p>
+
+    <h3>Вход через Google</h3>
+    <p>Для входа нужен аккаунт Google. Приложение просит одно разрешение: работать со своей скрытой папкой на Google Диске. Другие файлы на Диске ему недоступны. Адрес почты и номер аккаунта приложение получает от Google и хранит только на телефоне: чтобы показать, кто вошёл, и не смешать записи разных людей.</p>
+    <p>Данные из аккаунта Google используются только для сохранения и восстановления ваших записей. Они не продаются, не передаются другим, не используются для рекламы и обучения ИИ. Приложение соблюдает правила Google о данных пользователей (Google API Services User Data Policy), включая требования об ограниченном использовании.</p>
 
     <h3>Разрешения</h3>
-    <p>Приложение использует звук, вибрацию и, если вы разрешите, уведомления: они предупреждают за 10 секунд до конца отдыха и сообщают, что отдых закончился. В настройках телефона можно разрешить точные сигналы, чтобы они приходили вовремя при погашенном экране. Эти разрешения не дают приложению доступа к вашим данным.</p>
+    <p>Приложение использует интернет для входа и копии на Google Диске, звук, вибрацию и, если вы разрешите, уведомления: они предупреждают за 10 секунд до конца отдыха и сообщают, что отдых закончился. В настройках телефона можно разрешить точные сигналы, чтобы они приходили вовремя при погашенном экране. Эти разрешения не дают приложению доступа к вашим данным.</p>
 
     <h3>Как удалить данные</h3>
-    <p>Удалите приложение или очистите его данные в настройках телефона. Восстановить записи после этого нельзя.</p>
+    <ul>
+      <li>В приложении: «Настройки», «Мои записи», «Удалить все записи». Это стирает записи с телефона и копию с Google Диска. Восстановить их нельзя.</li>
+      <li>Кнопка «Выйти» убирает записи с телефона, но оставляет копию на вашем Google Диске.</li>
+      <li>Если приложение уже удалено, копию можно стереть на сайте Google Диска: «Настройки», «Управление приложениями», Entrain, «Удалить скрытые данные приложения». Файлы, которые вы сохранили сами, удалите сами.</li>
+    </ul>
 
     <h3>Тестирование</h3>
     <p>Если вы участвуете в тестировании, Google обрабатывает данные вашего аккаунта по своим правилам. Письма и отзывы, которые вы отправляете разработчику, используются только для ответа и улучшения приложения.</p>
@@ -65,18 +75,28 @@
       <li>workouts: exercises, weight, reps, times and dates;</li>
       <li>body weight, if you choose to record it;</li>
       <li>your answers to the plan questions: age, goal, days, equipment, experience and health limitations;</li>
-      <li>app settings.</li>
+      <li>app settings;</li>
+      <li>the email address and account number of the Google account you signed in with.</li>
     </ul>
 
     <h3>Where the data is kept</h3>
-    <p>The data is kept only on your phone. The app has no internet access and does not send the data to the developer or anyone else. Backup of the app's data to your Google account is turned off.</p>
-    <p>The app has no sign-up, no ads and no analytics.</p>
+    <p>The data is kept on your phone. A copy is kept in the app's hidden folder on your Google Drive, so your records come back after you change phones or uninstall the app. The app creates and updates this copy itself and sends it to Google over a secure connection. The developer has no access to the records on the phone or to the copy, and the app has no server of its own.</p>
+    <p>The app has no ads and no analytics.</p>
+    <p>You can save your records to a file yourself. It contains your body weight and health answers, and anyone you give it to can read it.</p>
+
+    <h3>Google sign-in</h3>
+    <p>A Google account is required to sign in. The app asks for one permission: to use its own hidden folder on Google Drive. It cannot see your other Drive files. The app receives your email address and account number from Google and keeps them only on the phone, to show who is signed in and to avoid mixing different people's records.</p>
+    <p>Google account data is used only to save and restore your records. It is not sold, shared, or used for advertising or AI training. The app follows the Google API Services User Data Policy, including the Limited Use requirements.</p>
 
     <h3>Permissions</h3>
-    <p>The app uses sound, vibration and, if you allow it, notifications: they warn you 10 seconds before a rest period ends and tell you when it is over. In your phone settings you can allow exact alarms so the signals arrive on time while the screen is off. These permissions do not give the app access to your data.</p>
+    <p>The app uses the internet for sign-in and the Google Drive copy, sound, vibration and, if you allow it, notifications: they warn you 10 seconds before a rest period ends and tell you when it is over. In your phone settings you can allow exact alarms so the signals arrive on time while the screen is off. These permissions do not give the app access to your data.</p>
 
     <h3>How to delete the data</h3>
-    <p>Uninstall the app or clear its data in your phone settings. The records cannot be restored afterwards.</p>
+    <ul>
+      <li>In the app: Settings («Настройки»), My records («Мои записи»), Delete all records («Удалить все записи»). This erases the records from the phone and the copy on Google Drive. They cannot be restored.</li>
+      <li>Sign out («Выйти») removes the records from the phone but leaves the copy on your Google Drive.</li>
+      <li>If the app is already uninstalled, you can erase the copy on the Google Drive website: Settings, Manage apps, Entrain, Delete hidden app data. Files you saved yourself are yours to delete.</li>
+    </ul>
 
     <h3>Testing</h3>
     <p>If you take part in testing, Google processes your account data under its own policies. Emails and feedback you send to the developer are used only to reply to you and to improve the app.</p>
